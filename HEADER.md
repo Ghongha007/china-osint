@@ -4,6 +4,8 @@ Public records, open data, research databases and tools for investigating storie
 
 **{N} sources. Last full check: {CHECKED}.** {OK} loaded for us; {UNREACHABLE} could not be reached from our checker and are marked in the table. Many mainland government sites are slow or block visitors from outside China, and some Western research sites block automated checks, so a source marked that way may still work for you in a browser.
 
+Looking for another country? Pick it on the **[OSINT Globe](https://ghongha007.github.io/osint-globe/)** to find its list, or suggest one.
+
 ## How to read the tables
 
 - **Access** says what stands between you and the data: *Open* (nothing), *Free login*, *Captcha* (free, but a captcha on each search), *Paid*, or *Partly paid*.
