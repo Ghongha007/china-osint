@@ -1774,5 +1774,15 @@
     "run_by": "Baidu",
     "status": "ok",
     "checked": "2026-11-19"
+  },
+  {
+    "category": "Sanctions, export controls and entity lists",
+    "name": "China Policy Tracker Data (2026–2027) — CPCVoice",
+    "url": "https://github.com/cpcvoice-research/china-policy-tracker-data",
+    "what": "Open CC BY 4.0 bilingual CSV/JSON datasets extracted from primary PRC .gov.cn notices covering dual-use export control HS codes (e.g., MOFCOM/GACC No. 63 [2026]), anti-dumping duty schedules (PPS No. 62, EPDM No. 69), 2027 retail consumption tax, cross-border data pathways, and statutory compliance deadlines. Archived on Zenodo DOI 10.5281/zenodo.25443326.",
+    "access": "open",
+    "run_by": "CPCVoice Research Desk (independent)",
+    "status": "ok",
+    "checked": "2026-12-28"
   }
 ]
